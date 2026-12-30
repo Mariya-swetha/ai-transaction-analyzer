@@ -1,0 +1,16 @@
+transaction_id,transaction_date,amount,merchant_category,country,transaction_type
+TXN001,2026-12-01 09:15,45,Grocery,USA,Purchase
+TXN002,2026-12-01 10:30,65,Gas,USA,Purchase
+TXN003,2026-12-01 11:00,120,Restaurant,USA,Purchase
+TXN004,2026-12-01 12:15,89,Grocery,USA,Purchase
+TXN005,2026-12-01 13:00,250,Clothing,USA,Purchase
+TXN006,2026-12-01 14:30,4500,Electronics,USA,Purchase
+TXN007,2026-12-01 15:00,35,Restaurant,USA,Purchase
+TXN008,2026-12-01 16:30,75,Gas,USA,Purchase
+TXN009,2026-12-01 23:55,9800,Transfer,Other,Wire
+TXN010,2026-12-02 08:15,42,Grocery,USA,Purchase
+TXN011,2026-12-02 09:30,55,Restaurant,USA,Purchase
+TXN012,2026-12-02 02:15,7500,Transfer,Other,Wire
+TXN013,2026-12-02 12:00,80,Gas,USA,Purchase
+TXN014,2026-12-02 13:30,110,Clothing,USA,Purchase
+TXN015,2026-12-02 14:00,49,Grocery,USA,Purchase
